@@ -40,5 +40,22 @@ Nav2 기반의 자율주행 솔루션입니다. 본 솔루션은 Nvidia AGX Orin
 Gremsy 카메라를 원격으로 활용하기 위한 서버 솔루션입니다. 본 솔루션은 Nvidia AGX Orin 기반의 온디바이스 보드에서 실행되며, 온디바이스 보드에서 취득한 이미지 정보를 외부로 송출하는 역할을 합니다.
 사용 방법은 [camera_api](./camera_api) 디렉토리를 참고하세요.
 
+#### 3.4. ROS2 인터페이스 SDK (2026 업데이트)
+외부 개발자가 로봇의 데이터와 기능을 ROS2로 활용할 수 있도록 인터페이스 명세, 경량 Python SDK, 예제 및 기능 검증 코드를 제공합니다. 로봇 내부 제어 및 자율주행 알고리즘 구현은 포함하지 않습니다.
+
+- **GNSS/INS 데이터 취득 인터페이스 9종**: 위치(원시/융합), ECEF 오도메트리, 속도, IMU, 측위 품질, 필터 상태, GNSS 보정 상태 토픽 구독 및 데이터 유효성 검사
+- **자율주행·임무장비 ROS2 Service API 6종**: 지도 기반/GPS 기반 자율주행, LiDAR SLAM, 장치 관리, 데이터 기록, 카메라 짐벌 인터페이스의 activate/deactivate 호출 래퍼 (기본 dry-run, 이동 가능 기능은 운영자 승인 필요)
+- **다기종 로봇 공통 인터페이스 명세**: 논리 인터페이스 IF-01~IF-10, 상태/오류 코드, 어댑터 구조, 시험 항목
+- **mock 로봇 노드**: 실제 장비 없이 SDK와 예제를 시험
+
+사용 방법은 [ros2_interfaces](./ros2_interfaces) 디렉토리를 참고하세요. ([API Reference](./ros2_interfaces/docs/api_reference.md) · [공통 인터페이스 명세](./ros2_interfaces/docs/common_interface_spec.md))
+
+### 업데이트 이력
+| 연도 | 공개 내용 |
+| --- | --- |
+| 2024 | 프로젝트 초기 구조, 온디바이스 AI Detection & Tracking, 자율주행 시뮬레이터 |
+| 2025 | 카메라 임무장비 API 서버 |
+| 2026 | ROS2 인터페이스 SDK (GNSS/INS 인터페이스 9종, Service API 6종, 공통 인터페이스 명세, 예제 및 시험) |
+
 ### License
 이 프로젝트는 GPL-3.0를 준수합니다. 자세한 내용은 [LICENSE](LICENSE) 파일을 참조하세요.

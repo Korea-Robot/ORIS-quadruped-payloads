@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>oris_payload_sdk</name>
+  <version>0.1.0</version>
+  <description>
+    Lightweight ROS2 client SDK for the ORIS quadruped payload platform:
+    9 GNSS/INS topics, 6 mission/autonomy service functions and the
+    multi-platform common interface, with mock based examples and tests.
+  </description>
+  <maintainer email="remmarp@gmail.com">remmarp</maintainer>
+  <license>GPL-3.0</license>
+  <url type="repository">https://github.com/Korea-Robot/ORIS-quadruped-payloads</url>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>rosidl_runtime_py</exec_depend>
+  <exec_depend>std_srvs</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>nav_msgs</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>microstrain_inertial_msgs</exec_depend>
+  <exec_depend>python3-yaml</exec_depend>
+
+  <test_depend>ament_flake8</test_depend>
+  <test_depend>ament_pep257</test_depend>
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

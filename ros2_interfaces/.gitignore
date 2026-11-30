@@ -1,0 +1,8 @@
+# colcon / Python build artifacts (ros2_interfaces only)
+build/
+install/
+log/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/

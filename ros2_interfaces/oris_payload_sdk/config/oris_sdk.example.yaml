@@ -1,0 +1,16 @@
+# ORIS payload SDK configuration example.
+# Use with:  --config <file>   or   export ORIS_SDK_CONFIG=<file>
+# ORIS_SDK_NAMESPACE overrides `namespace`.
+oris_sdk:
+  # Robot namespace prefixed to all endpoints ('' = none), e.g. 'robot1'
+  # makes /gnss/imu/data -> /robot1/gnss/imu/data
+  namespace: ''
+  # Seconds to wait for a service server to appear
+  wait_for_service_timeout_s: 2.0
+  # Seconds to wait for a service response
+  service_timeout_s: 5.0
+  # Samples older than this (receive time - header.stamp) are STALE
+  stale_after_s: 2.0
+  # Subscriber reliability: best_effort (matches any publisher) | reliable
+  reliability: best_effort
+  qos_depth: 10
